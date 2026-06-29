@@ -1,0 +1,40 @@
+---
+title: "Week 5 Class Notes"
+subtitle: "IBM 3202"
+author: "Dia Kaewdee"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Class Overview
+
+Final project due July 7th. He said it should take ten minutes if we're familiar enough with the content.
+
+Assignments due Monday, Tuesday, Wednesday, and Thursday.
+
+# Assignment Deadline Adjustment
+
+Assignments can be turned in on the weeknd, but he doesn't want to hear any complaints about us not enjoying our holiday weekend.
+
+# Positron
+
+Miscellaneous notes taken while Professor Jung was using Positron:
+
+- Did not post videos on how to publish on Positron, but it should be similar to RStudio
+
+- To publish the page, type the exact name of the qmd file or right-click and click "Copy Relative Path". Type quarto publish *insert file name* in the terminal.
+
+- GitHub pages is the most reliable way to publish
+
+# Appendix
+
+- My webpage for this work:
